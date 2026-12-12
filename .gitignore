@@ -1,0 +1,5 @@
+.godot/
+.tools/
+.godot-*.zip
+dist/
+/照片/
